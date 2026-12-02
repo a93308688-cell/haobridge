@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAOBRIDGE 하오브릿지 · 好桥 — 한국 기업의 중국 진출</title>
+<meta name="description" content="한국의 좋은 기업과 중국의 바른 파트너를 직접 잇습니다. 무료 중국 진출 진단, 중국 파트너 매칭, 개별 상담.">
+<meta property="og:title" content="HAOBRIDGE 하오브릿지 · 好桥">
+<meta property="og:description" content="중국으로 가는 길은 하나의 다리에서 시작됩니다. 무료 진출 진단 · 파트너 매칭 · 개별 상담">
+<meta property="og:image" content="assets/haobridge-logo.png">
+<link rel="icon" href="assets/haobridge-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@200;300;400&family=Noto+Serif+SC:wght@200;300&family=Noto+Sans+KR:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#0D0C0A;--bg2:#121110;--ivory:#EDE6D8;--gold:#C9AE7E;--line:#2A2722;--line2:#3A352D;--mute:#A59E91;--mute2:#8A8378;--ink:#1A1814}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ivory);font-family:'Noto Sans KR',sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:var(--ivory);text-decoration:none;transition:color .2s}a:hover{color:var(--gold)}
+.serif{font-family:'Noto Serif KR',serif}.latin{font-family:'Cormorant Garamond',serif}.han{font-family:'Noto Serif SC',serif}
+.wrap{max-width:1320px;margin:0 auto;padding:0 48px}
+.eyebrow{margin:0;font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:6px;color:var(--gold)}
+.btn{display:inline-block;padding:20px 48px;border:1px solid var(--gold);color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:5px;background:transparent;cursor:pointer;transition:all .25s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+.btn.solid{background:var(--gold);color:var(--bg);font-weight:500}.btn.solid:hover{background:#D8C7A3}
+.btn[disabled]{opacity:.5;cursor:wait}
+/* header */
+header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(13,12,10,.92);backdrop-filter:blur(8px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 48px;max-width:1320px;margin:0 auto}
+.nav nav{display:flex;gap:34px;flex:1;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:3px}
+.nav nav.r{justify-content:flex-end}
+.nav a.on{color:var(--gold)}
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px}
+.brand img{height:42px;width:auto;display:block}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:8px;padding-left:8px}
+.menu-btn{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;padding:0}
+.menu-btn i{display:block;width:26px;height:1px;background:var(--ivory)}.menu-btn i+i{width:18px;background:var(--gold)}
+.mobile-menu{display:none;flex-direction:column;border-top:1px solid var(--line);padding:12px 24px 24px}
+.mobile-menu a{padding:16px 0;border-bottom:1px solid var(--line);font-family:'Cormorant Garamond',serif;letter-spacing:4px}
+.mobile-menu.open{display:flex}
+/* pages */
+.page{display:none;animation:fade .5s ease}.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{position:relative;text-align:center;padding:110px 48px 130px;overflow:hidden}
+.hero .ghost{position:absolute;top:0;left:50%;transform:translateX(-50%);font-family:'Noto Serif SC',serif;font-weight:200;font-size:560px;line-height:1;color:#16140F;pointer-events:none;user-select:none}
+.hero>*{position:relative}
+.hero .logo{width:min(400px,78%);height:auto;display:block;margin:0 auto 48px}
+.hero h1{margin:40px 0 0;font-family:'Noto Serif KR',serif;font-weight:200;font-size:72px;line-height:1.35;letter-spacing:-1px}
+.hero p.lead{margin:44px auto 0;max-width:560px;font-size:17px;line-height:2;color:var(--mute)}
+.hero .ctas{margin-top:52px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.note{margin-top:22px;font-size:14px;color:var(--mute2)}
+.ivory{background:var(--ivory);color:var(--ink);padding:150px 48px}
+.ivory .eyebrow{color:#8C7550}
+.center{text-align:center}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:8px}
+.trio .h{font-family:'Noto Serif SC',serif;font-weight:300;font-size:40px;color:#8C7550;margin:0}
+.trio p{margin:14px 0 0;font-size:15px;line-height:1.9;color:#5A554C}
+.vline{width:1px;height:72px;background:#B8996A;margin:64px auto}
+section.block{padding:150px 0}
+.head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:72px}
+.head-row h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:72px;letter-spacing:2px;line-height:1}
+.head-row p{margin:0;font-family:'Noto Serif KR',serif;font-weight:300;font-size:18px;color:var(--mute)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line2)}
+.cols3 article{padding:52px 40px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px}
+.cols3 article:first-child{padding-left:0}.cols3 article:last-child{border-right:0;padding-right:0}
+.cols3 .no{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--gold)}
+.cols3 h3{margin:0;font-family:'Noto Serif KR',serif;font-weight:300;font-size:30px}
+.cols3 p{margin:0;font-size:15px;line-height:2;color:var(--mute)}
+.cols3 a.more{margin-top:auto;font-family:'Cormorant Garamond',serif;letter-spacing:3px;font-size:14px;color:var(--gold)}
+.journey{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:130px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr)}
+.steps div{padding:0 28px;border-left:1px solid var(--line2)}
+.steps b{display:block;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:64px;color:var(--line2);line-height:1}
+.steps div:last-child b{color:var(--gold)}
+.steps h4{margin:22px 0 8px;font-family:'Noto Serif KR',serif;font-size:20px;font-weight:300}
+.steps p{margin:0;font-size:14px;line-height:1.9;color:var(--mute2)}
+.cta-band{padding:150px 48px;text-align:center}
+.cta-band h2{margin:0;font-family:'Noto Serif KR',serif;font-weight:200;font-size:42px;line-height:1.6}
+/* rows (principles / service detail) */
+.row{display:flex;flex-wrap:wrap;gap:24px 64px;padding:52px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .k{flex:0 0 120px;font-family:'Noto Serif SC',serif;font-weight:300;font-size:56px;color:var(--gold)}
+.row h3{flex:1 1 260px;margin:0;font-family:'Noto Serif KR',serif;font-weight:300;font-size:30px}
+.row p{flex:1 1 380px;margin:0;font-size:16px;line-height:2;color:var(--mute)}
+.cities{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #B8996A}
+.cities p{margin:0;padding:22px 0;border-bottom:1px solid #D6CDBB;font-family:'Noto Serif KR',serif;font-size:20px}
+.cities span{font-family:'Noto Serif SC',serif;font-size:14px;color:#8C7550;margin-left:6px}
+.svc{display:flex;flex-wrap:wrap;gap:48px 96px;padding:90px 0;border-top:1px solid var(--line2)}
+.svc .l{flex:1 1 360px}.svc .r{flex:1 1 460px}
+.svc .it{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:28px;color:var(--gold)}
+.svc h2{margin:22px 0 0;font-family:'Noto Serif KR',serif;font-weight:200;font-size:54px;line-height:1.3}
+.svc .l p{margin:26px 0 0;font-size:16px;line-height:2.1;color:var(--mute)}
+.svc .r .cap{margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:4px;color:var(--mute2)}
+.svc .r p.li{margin:0;padding:20px 0;border-bottom:1px solid var(--line);font-family:'Noto Serif KR',serif;font-size:19px}
+.svc .l .btn{margin-top:36px}
+/* forms */
+.formwrap{max-width:1200px;margin:0 auto;padding:120px 48px 150px;display:flex;flex-wrap:wrap;gap:96px}
+.formwrap .side{flex:1 1 320px}
+.formwrap .side h1{margin:34px 0 0;font-family:'Noto Serif KR',serif;font-weight:200;font-size:54px;line-height:1.4}
+.formwrap .side .bar{width:56px;height:1px;background:var(--gold);margin:48px 0}
+.formwrap .side dl{margin:0;display:flex;flex-direction:column;gap:24px}
+.formwrap .side dt{font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:4px;color:var(--mute2)}
+.formwrap .side dd{margin:8px 0 0;font-family:'Noto Serif KR',serif;font-size:17px;line-height:1.8}
+form.lux{flex:999 1 560px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 44px;align-content:start}
+form.lux .full{grid-column:1/-1}
+form.lux label,form.lux .lbl{display:flex;flex-direction:column;gap:12px;font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:3px;color:var(--mute2)}
+form.lux label em,form.lux .lbl em{font-style:normal;color:var(--gold)}
+form.lux input,form.lux textarea,form.lux select{font-family:'Noto Sans KR',sans-serif;font-size:17px;font-weight:300;color:var(--ivory);background:transparent;border:0;border-bottom:1px solid var(--line2);padding:12px 0;border-radius:0;transition:border-color .2s}
+form.lux select{appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C9AE7E' fill='none'/%3E%3C/svg%3E") no-repeat right 4px center;cursor:pointer}
+form.lux select option{background:#121110;color:var(--ivory)}
+form.lux input:focus,form.lux textarea:focus,form.lux select:focus{outline:none;border-bottom-color:var(--gold)}
+form.lux input::placeholder,form.lux textarea::placeholder{color:#5E584F}
+form.lux textarea{resize:vertical;min-height:90px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{padding:12px 22px;font-family:'Noto Sans KR',sans-serif;font-size:15px;font-weight:300;background:transparent;border:1px solid var(--line2);color:var(--mute);cursor:pointer;transition:all .2s}
+.chips button:hover{border-color:var(--mute2);color:var(--ivory)}
+.chips button.on{border-color:var(--gold);color:var(--gold)}
+.hp{position:absolute;left:-9999px;opacity:0}
+.agree{grid-column:1/-1;display:flex!important;flex-direction:row!important;align-items:flex-start;gap:12px!important;font-family:'Noto Sans KR',sans-serif!important;font-size:14px!important;letter-spacing:0!important;line-height:1.7;color:var(--mute2)}
+.agree input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--gold)}
+.err{grid-column:1/-1;margin:0;color:#E3A08F;font-size:14px;min-height:20px}
+/* result */
+.result{max-width:1000px;margin:0 auto;padding:110px 48px 150px}
+.score{text-align:center;padding-bottom:64px;border-bottom:1px solid var(--line)}
+.score .num{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:180px;line-height:1;color:var(--gold)}
+.score .grade{margin:36px 0 0;font-family:'Cormorant Garamond',serif;letter-spacing:5px;color:var(--mute2)}
+.score .verdict{margin:28px 0 0;font-family:'Noto Serif KR',serif;font-weight:300;font-size:26px}
+.axes{padding:56px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
+.axis{display:grid;grid-template-columns:200px 1fr 70px;gap:24px;align-items:center}
+.axis .t{font-family:'Noto Serif KR',serif;font-size:17px}
+.axis .track{height:2px;background:var(--line2);position:relative}
+.axis .fill{position:absolute;inset:0 auto 0 0;background:var(--gold);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.axis .v{text-align:right;font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--mute)}
+.todos{padding:56px 0}
+.todos ol{margin:28px 0 0;padding:0;list-style:none;counter-reset:t}
+.todos li{counter-increment:t;display:flex;gap:28px;padding:24px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.9;color:#D9D2C4}
+.todos li:before{content:counter(t,upper-roman)'.';flex:0 0 40px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--gold)}
+.result .next{margin-top:56px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.mailnote{margin:28px 0 0;text-align:center;font-size:14px;color:var(--mute2)}
+.thanks{position:relative;max-width:1000px;margin:0 auto;padding:170px 48px 190px;text-align:center;overflow:hidden}
+.thanks .ghost{position:absolute;top:30px;left:50%;transform:translateX(-50%);font-family:'Noto Serif SC',serif;font-weight:200;font-size:420px;line-height:1;color:#16140F}
+.thanks>*{position:relative}
+.thanks h1{margin:36px 0 0;font-family:'Noto Serif KR',serif;font-weight:200;font-size:52px;line-height:1.45}
+.thanks p{margin:32px 0 0;font-size:17px;line-height:2;color:var(--mute)}
+.thanks .no{margin-top:28px;font-family:'Cormorant Garamond',serif;letter-spacing:4px;color:var(--gold)}
+.demo{background:#2A2215;color:#E8D3A8;font-size:13px;text-align:center;padding:10px 16px}
+footer{border-top:1px solid var(--line);padding:72px 48px 56px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+footer img{width:190px;height:auto}
+footer .han{font-weight:300;font-size:12px;letter-spacing:8px;color:var(--gold)}
+footer nav{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:18px;font-family:'Cormorant Garamond',serif;letter-spacing:3px;font-size:14px;color:var(--mute2)}
+footer small{margin-top:16px;font-size:12px;color:#6E685E;line-height:1.9}
+@media (max-width:900px){
+  .wrap{padding:0 24px}.nav{padding:16px 20px}
+  .nav nav{display:none}.menu-btn{display:flex}
+  .brand{flex-direction:row;gap:10px}.brand img{height:32px}
+  .hero{padding:72px 24px 90px}.hero .ghost{font-size:300px}
+  .hero h1{font-size:36px}.hero p.lead{font-size:15px}
+  .ivory{padding:90px 24px}.trio{gap:20px}.trio .h{font-size:30px}
+  section.block{padding:90px 0}.head-row h2{font-size:48px}
+  .cols3,.steps{grid-template-columns:1fr}.cols3 article{padding:36px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .steps div{padding:24px 0 24px 20px;border-left:1px solid var(--line2)}
+  .journey{padding:90px 0}.cta-band{padding:100px 24px}.cta-band h2{font-size:28px}
+  .svc{padding:60px 0}.svc h2{font-size:40px}
+  .row .k{font-size:40px;flex-basis:60px}.row h3{font-size:24px}
+  .cities{grid-template-columns:repeat(2,1fr)}
+  .formwrap{padding:80px 24px 100px;gap:56px}.formwrap .side h1{font-size:38px}
+  form.lux{grid-template-columns:1fr;gap:32px}
+  .result{padding:80px 24px 100px}.score .num{font-size:130px}.score .verdict{font-size:20px}
+  .axis{grid-template-columns:1fr 56px;gap:10px}.axis .t{grid-column:1/-1}
+  .thanks{padding:110px 24px 130px}.thanks h1{font-size:34px}.thanks .ghost{font-size:280px}
+  .btn{padding:18px 32px}
+}
+</style>
+</head>
+<body>
+<div id="demoBar" class="demo" hidden>미리보기 모드 — 신청이 실제로 저장·발송되지 않습니다. (설치 후 자동으로 사라집니다)</div>
+
+<header class="top">
+  <div class="nav">
+    <nav><a href="#maison" data-r="maison">MAISON</a><a href="#services" data-r="services">SERVICES</a><a href="#diagnosis" data-r="diagnosis">DIAGNOSIS</a></nav>
+    <a href="#home" class="brand" aria-label="하오브릿지 홈"><img src="assets/haobridge-mark.png" alt="하오브릿지 로고"><span>HAOBRIDGE</span></a>
+    <nav class="r"><a href="#matching" data-r="matching">MATCHING</a><a href="#consult" data-r="consult">CONSULT</a><a href="#diagnosis" style="color:var(--gold)">무료 진단</a></nav>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" onclick="toggleMenu(this)"><i></i><i></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#maison">MAISON · 소개</a><a href="#services">SERVICES · 서비스</a><a href="#diagnosis">DIAGNOSIS · 무료 진단</a><a href="#matching">MATCHING · 파트너 매칭</a><a href="#consult">CONSULT · 개별 상담</a>
+  </div>
+</header>
+
+<main>
+<!-- ================= HOME ================= -->
+<section class="page" id="p-home">
+  <div class="hero">
+    <div class="ghost" aria-hidden="true">桥</div>
+    <img class="logo" src="assets/haobridge-logo.png" alt="HAOBRIDGE 하오브릿지 로고">
+    <p class="latin" style="margin:0;font-style:italic;font-size:20px;letter-spacing:2px;color:var(--gold)">Seoul — Shandong — Beyond</p>
+    <h1>중국으로 가는 길은<br>하나의 다리에서 시작됩니다</h1>
+    <p class="lead">한국의 좋은 기업과 중국의 바른 파트너를,<br>한 기업 한 기업 직접 잇습니다.</p>
+    <div class="ctas"><a class="btn solid" href="#diagnosis">무료 진출 진단</a><a class="btn" href="#matching">파트너 매칭 신청</a></div>
+    <p class="note">진단 · 매칭 · 상담 모두 무료 — 진단 결과는 화면과 메일로 바로 받아보실 수 있습니다</p>
+  </div>
+  <div class="ivory center">
+    <div style="max-width:960px;margin:0 auto">
+      <p class="eyebrow">LA MAISON</p>
+      <p class="serif" style="margin:44px 0 0;font-weight:300;font-size:clamp(24px,3.4vw,38px);line-height:1.75">많이 연결하지 않습니다.<br>맞는 곳만, 끝까지 연결합니다.</p>
+      <div class="vline"></div>
+      <div class="trio"><div><p class="h">好</p><p>좋은 기업을 고르고</p></div><div><p class="h">桥</p><p>바른 파트너와 잇고</p></div><div><p class="h">成</p><p>계약까지 함께 갑니다</p></div></div>
+    </div>
+  </div>
+  <section class="block"><div class="wrap">
+    <div class="head-row"><h2>Services</h2><p>세 가지의 정제된 서비스</p></div>
+    <div class="cols3">
+      <article><span class="no">I.</span><h3>무료 진출 진단</h3><p>업종과 준비 상황을 입력하면 중국 진출 가능성을 점수로 보여 드리고, 먼저 할 일을 정리한 리포트를 메일로 보내드립니다.</p><a class="more" href="#diagnosis">진단 받기 →</a></article>
+      <article><span class="no">II.</span><h3>파트너 매칭</h3><p>유통 · 제조 · 투자 중 귀사에 맞는 단 몇 곳. 중국 전역에서 직접 고르고 소개합니다.</p><a class="more" href="#matching">매칭 신청 →</a></article>
+      <article><span class="no">III.</span><h3>개별 상담</h3><p>궁금한 것을 직접 물어보세요. 전화 · 화상 · 대면 중 편한 방식으로 상담해 드립니다.</p><a class="more" href="#consult">상담 예약 →</a></article>
+    </div>
+  </div></section>
+  <div class="journey"><div class="wrap">
+    <p class="eyebrow center" style="margin-bottom:68px">THE JOURNEY</p>
+    <div class="steps">
+      <div><b>01</b><h4>무료 진단</h4><p>1분이면 끝납니다</p></div>
+      <div><b>02</b><h4>진단 리포트</h4><p>화면과 메일로 바로</p></div>
+      <div><b>03</b><h4>개별 상담</h4><p>담당자가 직접 연락드립니다</p></div>
+      <div><b>04</b><h4>중국 파트너와 만남</h4><p>다리를 건너는 순간</p></div>
+    </div>
+  </div></div>
+  <div class="cta-band"><h2>귀사를 위한 한 자리를 준비하겠습니다</h2><a class="btn" style="margin-top:52px" href="#diagnosis">무료 진단 시작하기</a></div>
+</section>
+
+<!-- ================= MAISON ================= -->
+<section class="page" id="p-maison">
+  <div class="wrap" style="padding-top:130px;padding-bottom:110px;display:flex;flex-wrap:wrap;gap:72px;align-items:flex-end">
+    <div style="flex:999 1 520px"><p class="eyebrow">LA MAISON</p><h1 class="serif" style="margin:36px 0 0;font-weight:200;font-size:clamp(36px,5vw,68px);line-height:1.35">우리는 중개하지 않습니다.<br>책임지고 잇습니다.</h1></div>
+    <p style="flex:1 1 320px;margin:0;font-size:16px;line-height:2.1;color:var(--mute)">하오브릿지는 한국 기업과 중국 기업 사이에 놓이는 다리입니다. 소개로 끝나지 않고, 첫 미팅과 첫 계약, 그 이후까지 곁에 서 있습니다.</p>
+  </div>
+  <div style="position:relative;height:clamp(300px,40vw,500px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);display:flex;align-items:center;justify-content:center;overflow:hidden">
+    <div class="han" aria-hidden="true" style="font-weight:200;font-size:clamp(200px,28vw,400px);line-height:1;color:#1C1A16;letter-spacing:.1em">好桥</div>
+    <p class="latin" style="position:absolute;margin:0;font-style:italic;font-weight:300;font-size:clamp(26px,3.2vw,44px);text-align:center;line-height:1.5;padding:0 24px">“A good bridge is measured<br>by who crosses it.”</p>
+  </div>
+  <section class="block"><div class="wrap">
+    <div class="head-row"><h2>Principles</h2><p>하오브릿지가 지키는 세 가지</p></div>
+    <div style="border-top:1px solid var(--line2)">
+      <div class="row"><span class="k">少</span><h3>적게, 그러나 정확하게</h3><p>수십 곳의 명단을 드리지 않습니다. 귀사에 맞는 단 몇 곳만 골라, 왜 그곳인지 설명드립니다.</p></div>
+      <div class="row"><span class="k">终</span><h3>처음부터 끝까지</h3><p>진단에서 소개, 미팅, 계약까지 한 담당자가 같은 기업을 끝까지 맡습니다.</p></div>
+      <div class="row"><span class="k">地</span><h3>현장에서 확인합니다</h3><p>서류로만 보지 않습니다. 파트너의 공장과 사무실을 직접 찾아가 눈으로 확인합니다.</p></div>
+    </div>
+  </div></section>
+  <div class="ivory"><div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:72px">
+    <div style="flex:1 1 300px"><p class="eyebrow">WHERE WE CONNECT</p><h2 class="serif" style="margin:30px 0 0;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.45">산둥에서 시작해<br>중국 전역으로</h2></div>
+    <div class="cities" style="flex:999 1 480px">
+      <p>지난<span>济南</span></p><p>칭다오<span>青岛</span></p><p>옌타이<span>烟台</span></p><p>웨이하이<span>威海</span></p><p>베이징<span>北京</span></p><p>상하이<span>上海</span></p><p>선전<span>深圳</span></p><p>광저우<span>广州</span></p><p>하얼빈<span>哈尔滨</span></p>
+    </div>
+  </div></div>
+  <div class="cta-band"><h2>다리를 건너실 준비가 되셨다면</h2><a class="btn" style="margin-top:52px" href="#diagnosis">무료 진단 시작하기</a></div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="page" id="p-services">
+  <div class="wrap center" style="padding-top:130px;padding-bottom:90px">
+    <p class="eyebrow">THE SERVICES</p>
+    <h1 class="latin" style="margin:36px 0 0;font-weight:300;font-size:clamp(56px,9vw,120px);line-height:1;letter-spacing:2px">Three Crossings</h1>
+    <p class="serif" style="margin:36px auto 0;max-width:560px;font-weight:300;font-size:20px;line-height:1.9;color:var(--mute)">진단, 매칭, 상담. 세 번의 건넘으로 중국 시장에 닿습니다.</p>
+  </div>
+  <div class="wrap">
+    <div class="svc"><div class="l"><p class="it">I. Diagnosis</p><h2>무료 진출 진단</h2><p>지금 중국에 가도 되는지, 간다면 무엇부터 준비해야 하는지. 1분 입력으로 점수와 할 일을 바로 받아보세요.</p><a class="btn" href="#diagnosis">진단 받기</a></div>
+      <div class="r"><p class="cap">WHAT YOU RECEIVE</p><p class="li">100점 만점 진출 가능성 점수와 등급</p><p class="li">시장 · 인허가 · 준비도 · 파트너 4개 항목 평가</p><p class="li">업종별 중국 인허가 안내</p><p class="li">먼저 준비할 일 정리 (메일 리포트)</p></div></div>
+    <div class="svc"><div class="l"><p class="it">II. Matching</p><h2>파트너 매칭</h2><p>유통사, 제조사, 투자사 가운데 귀사와 맞는 단 몇 곳. 직접 고르고, 직접 소개합니다.</p><a class="btn" href="#matching">매칭 신청</a></div>
+      <div class="r"><p class="cap">WHAT YOU RECEIVE</p><p class="li">맞춤 파트너 매칭 리포트</p><p class="li">파트너별 추천 이유와 검토 의견</p><p class="li">중문 소개 메시지 대신 작성</p><p class="li">첫 화상 미팅 주선</p></div></div>
+    <div class="svc" style="border-bottom:1px solid var(--line2)"><div class="l"><p class="it">III. Consultation</p><h2>개별 상담 · 현지 동행</h2><p>상담에서 출발해 현지 출장, 박람회, 계약 테이블까지 필요한 만큼 함께합니다.</p><a class="btn" href="#consult">상담 예약</a></div>
+      <div class="r"><p class="cap">WHAT YOU RECEIVE</p><p class="li">전화 · 화상 · 대면 개별 상담</p><p class="li">현지 출장 일정 설계와 미팅 동행</p><p class="li">중문 브랜드 · 회사소개서 · 박람회 지원</p><p class="li">파트너 공장 · 사무실 현장 확인</p></div></div>
+  </div>
+  <div class="cta-band"><h2>어디서부터 시작할지 모르셔도 괜찮습니다</h2><p class="note">진단 · 매칭 · 상담 모두 무료로 진행됩니다</p><a class="btn" style="margin-top:44px" href="#diagnosis">무료 진단 시작하기</a></div>
+</section>
+
+<!-- ================= DIAGNOSIS ================= -->
+<section class="page" id="p-diagnosis">
+  <div id="diagForm" class="formwrap">
+    <div class="side"><p class="eyebrow">DIAGNOSIS</p><h1>중국 진출,<br>지금 가능할까요</h1><div class="bar"></div>
+      <dl><div><dt>ONE MINUTE</dt><dd>질문 몇 개면 끝납니다</dd></div><div><dt>INSTANT RESULT</dt><dd>점수와 할 일을 화면에서 바로</dd></div><div><dt>BY E-MAIL</dt><dd>상세 리포트를 메일로 보내드립니다</dd></div><div><dt>COMPLIMENTARY</dt><dd>모든 과정 무료</dd></div></dl></div>
+    <form class="lux" data-kind="diag" novalidate>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span>COMPANY · 회사명 <em>*</em></span><input name="company" required autocomplete="organization"></label>
+      <label><span>INDUSTRY · 업종 <em>*</em></span><select name="industry" required><option value="">선택해 주세요</option><option value="med">의료기기</option><option value="cos">화장품 · 뷰티</option><option value="food">건강기능식품 · 식품</option><option value="pharma">바이오 · 제약 원료</option><option value="goods">소비재 · 생활용품</option><option value="ind">산업 · 부품 · 소재</option><option value="it">IT · AI · 소프트웨어</option><option value="etc">기타</option></select></label>
+      <label class="full">PRODUCT · 주력 제품<input name="product" placeholder="예: 생분해성 의료용 복합소재"></label>
+      <div class="lbl full"><span>STAGE · 중국 진출 단계 <em>*</em></span><div class="chips" data-name="stage"><button type="button" data-v="idea">처음 검토</button><button type="button" data-v="research">시장 조사 중</button><button type="button" data-v="contact">파트너 접촉 중</button><button type="button" data-v="export">이미 수출 중</button></div></div>
+      <div class="lbl full"><span>CERTIFICATION · 인증 · 허가 <em>*</em></span><div class="chips" data-name="cert"><button type="button" data-v="none">아직 없음</button><button type="button" data-v="kr">국내 인증 보유</button><button type="button" data-v="cnwip">중국 인증 진행 중</button><button type="button" data-v="cn">중국 인증 보유</button></div></div>
+      <div class="lbl full"><span>PARTNER · 원하는 파트너 <em>*</em></span><div class="chips" data-name="goal"><button type="button" data-v="dist">유통</button><button type="button" data-v="mfg">제조 · OEM</button><button type="button" data-v="inv">투자</button><button type="button" data-v="jv">합작 · 공동 법인</button><button type="button" data-v="unsure">아직 모름</button></div></div>
+      <div class="lbl full"><span>CHINESE MATERIALS · 중문 회사소개서 <em>*</em></span><div class="chips" data-name="cnDocs"><button type="button" data-v="yes">있음</button><button type="button" data-v="no">없음</button></div></div>
+      <label><span>NAME · 담당자 <em>*</em></span><input name="name" required autocomplete="name"></label>
+      <label><span>E-MAIL · 리포트 받을 이메일 <em>*</em></span><input name="email" type="email" required autocomplete="email"></label>
+      <label class="full">PHONE · 연락처 (선택)<input name="phone" type="tel" autocomplete="tel"></label>
+      <label class="agree"><input type="checkbox" name="agree" required>진단 리포트 발송과 상담 안내를 위해 입력한 정보를 수집 · 이용하는 데 동의합니다. (보관: 상담 종료 후 1년)</label>
+      <p class="err" role="alert"></p>
+      <div class="full"><button class="btn solid" type="submit">진단 결과 보기</button></div>
+    </form>
+  </div>
+  <div id="diagResult" class="result" hidden>
+    <div class="score"><p class="eyebrow">YOUR RESULT</p><p class="serif" id="rCompany" style="margin:18px 0 28px;font-size:20px;color:var(--mute)"></p><div class="num" id="rTotal">0</div><p class="grade" id="rGrade"></p><p class="verdict" id="rVerdict"></p></div>
+    <div class="axes" id="rAxes"></div>
+    <div class="todos"><p class="eyebrow">WHAT TO PREPARE · 먼저 준비하실 일</p><ol id="rTodos"></ol></div>
+    <p class="mailnote" id="rMail"></p>
+    <div class="next"><a class="btn solid" href="#matching" id="toMatch">중국 파트너 매칭 신청</a><a class="btn" href="#consult">개별 상담 예약</a></div>
+  </div>
+</section>
+
+<!-- ================= MATCHING ================= -->
+<section class="page" id="p-matching">
+  <div class="formwrap" data-form="match">
+    <div class="side"><p class="eyebrow">MATCHING</p><h1>귀사에 맞는<br>중국 파트너를<br>찾아드립니다</h1><div class="bar"></div>
+      <dl><div><dt>ONE COMPANY, ONE REQUEST</dt><dd>한 기업당 한 번, 정성껏 진행합니다</dd></div><div><dt>MATCHING REPORT</dt><dd>파트너 후보와 추천 이유를 메일로</dd></div><div><dt>WITHIN THREE DAYS</dt><dd>담당자가 직접 연락드립니다</dd></div></dl></div>
+    <form class="lux" data-kind="match" novalidate>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span>COMPANY · 회사명 <em>*</em></span><input name="company" required autocomplete="organization"></label>
+      <label><span>INDUSTRY · 업종 <em>*</em></span><select name="industry" required><option value="">선택해 주세요</option><option value="med">의료기기</option><option value="cos">화장품 · 뷰티</option><option value="food">건강기능식품 · 식품</option><option value="pharma">바이오 · 제약 원료</option><option value="goods">소비재 · 생활용품</option><option value="ind">산업 · 부품 · 소재</option><option value="it">IT · AI · 소프트웨어</option><option value="etc">기타</option></select></label>
+      <label class="full"><span>PRODUCT · 주력 제품 <em>*</em></span><input name="product" required></label>
+      <div class="lbl full"><span>PARTNER · 원하는 파트너 <em>*</em></span><div class="chips" data-name="goal"><button type="button" data-v="dist">유통</button><button type="button" data-v="mfg">제조 · OEM</button><button type="button" data-v="inv">투자</button><button type="button" data-v="jv">합작 · 공동 법인</button><button type="button" data-v="unsure">아직 모름</button></div></div>
+      <label class="full">REGION · 희망 지역<input name="region" placeholder="비워 두시면 중국 전역에서 찾습니다"></label>
+      <label><span>NAME · 담당자 <em>*</em></span><input name="name" required autocomplete="name"></label>
+      <label><span>E-MAIL · 이메일 <em>*</em></span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span>PHONE · 연락처 <em>*</em></span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <label class="full">MESSAGE · 요청 사항 (선택)<textarea name="message" placeholder="원하시는 파트너 조건, 일정 등을 자유롭게 적어 주세요"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required>매칭 진행과 연락을 위해 입력한 정보를 수집 · 이용하는 데 동의합니다. (보관: 매칭 종료 후 1년)</label>
+      <p class="err" role="alert"></p>
+      <div class="full"><button class="btn solid" type="submit">매칭 신청하기</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= CONSULT ================= -->
+<section class="page" id="p-consult">
+  <div class="formwrap">
+    <div class="side"><p class="eyebrow">CONSULTATION</p><h1>편하신 시간에<br>찾아뵙겠습니다</h1><div class="bar"></div>
+      <dl><div><dt>PHONE · VIDEO · IN PERSON</dt><dd>전화 · 화상 · 대면 중 선택</dd></div><div><dt>CONFIRMATION</dt><dd>영업일 1일 안에 일정 확정 안내</dd></div></dl>
+      <a class="btn" id="calBtn" href="#" target="_blank" rel="noopener" style="margin-top:44px" hidden>예약 달력에서 바로 고르기</a></div>
+    <form class="lux" data-kind="consult" novalidate>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span>COMPANY · 회사명 <em>*</em></span><input name="company" required autocomplete="organization"></label>
+      <label><span>NAME · 담당자 <em>*</em></span><input name="name" required autocomplete="name"></label>
+      <label><span>E-MAIL · 이메일 <em>*</em></span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span>PHONE · 연락처 <em>*</em></span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>DATE · 희망 날짜<input name="date" type="date"></label>
+      <label>TIME · 희망 시간<select name="time"><option value="">협의</option><option>오전 (10–12시)</option><option>오후 (14–16시)</option><option>오후 늦게 (16–18시)</option></select></label>
+      <div class="lbl full">METHOD · 상담 방식<div class="chips" data-name="how"><button type="button" data-v="전화" class="on">전화</button><button type="button" data-v="화상">화상</button><button type="button" data-v="대면">대면</button></div></div>
+      <label class="full">TOPIC · 상담 내용 (선택)<textarea name="message" placeholder="궁금하신 점을 적어 주시면 준비해서 연락드립니다"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required>상담 진행을 위해 입력한 정보를 수집 · 이용하는 데 동의합니다. (보관: 상담 종료 후 1년)</label>
+      <p class="err" role="alert"></p>
+      <div class="full"><button class="btn solid" type="submit">상담 신청하기</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= THANKS ================= -->
+<section class="page" id="p-thanks">
+  <div class="thanks"><div class="ghost" aria-hidden="true">谢</div>
+    <p class="latin" style="margin:0;font-style:italic;font-size:26px;color:var(--gold)">Merci.</p>
+    <h1 id="tTitle">신청을 정중히 받았습니다</h1>
+    <p id="tBody"></p>
+    <p class="no" id="tNo"></p>
+    <div style="width:1px;height:64px;background:var(--gold);margin:56px auto"></div>
+    <a class="btn" href="#home">RETURN HOME</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/haobridge-logo.png" alt="HAOBRIDGE 하오브릿지 로고">
+  <span class="han">好 桥</span>
+  <nav><a href="#maison">MAISON</a><a href="#services">SERVICES</a><a href="#diagnosis">DIAGNOSIS</a><a href="#matching">MATCHING</a><a href="#consult">CONSULT</a></nav>
+  <small id="footInfo">운영 [운영 법인명] · 문의 [대표 메일]<br>© HAOBRIDGE · 好桥</small>
+</footer>
+
+<script>
+/* ===== 설정: 설치 후 이 두 줄만 바꾸면 됩니다 ===== */
+var API_URL = "https://script.google.com/macros/s/AKfycbx-8TX9h_6yibnOuGWYnoRP7Z5cRs_y2fYBL80dp-xKcxhwLp97kecZA7WE_TrqJT5w/exec";        // Apps Script 웹 앱 주소 (https://script.google.com/macros/s/.../exec)
+var CALENDAR_URL = "";   // 구글 캘린더 예약 페이지 주소 (없으면 비워 두세요)
+var FOOT_INFO = "문의 haobridge@gmail.com";      // 예: 운영 (주)○○ · 문의 haobridge@gmail.com
+/* =============================================== */
+
+// ===== 하오브릿지 진출 진단 계산 (사이트·Apps Script 공용) =====
+var HB_INDUSTRIES = {
+  med:   { name: '의료기기',            market: 23, rule: '중국 판매 전 NMPA(국가약품감독관리국) 등록이 필요합니다. 1등급은 신고(备案), 2·3등급은 허가(注册) 대상이며, 중국 내 법정 대리인을 지정해야 합니다.' },
+  cos:   { name: '화장품 · 뷰티',        market: 24, rule: '일반 화장품은 NMPA 신고(备案), 미백·자외선차단 등 특수 화장품은 허가(注册) 대상입니다. 성분·효능 근거 자료를 미리 준비해야 합니다.' },
+  food:  { name: '건강기능식품 · 식품',   market: 21, rule: '식품을 수출하려면 중국 해관총서(GACC) 해외 생산기업 등록이 먼저입니다. 건강기능식품은 보건식품 허가 또는 신고가 별도로 필요합니다.' },
+  pharma:{ name: '바이오 · 제약 원료',    market: 20, rule: '의약품·원료의약품은 NMPA 등록 대상이며, 원료는 원료약 등록(登记) 절차를 거칩니다. 절차가 길어 현지 파트너와 함께 준비하는 편이 유리합니다.' },
+  goods: { name: '소비재 · 생활용품',     market: 19, rule: '전기·전자 제품이나 어린이 용품은 중국 강제인증(CCC) 대상인지 먼저 확인해야 합니다. 온라인 판매는 크로스보더 전자상거래로 빠르게 시작할 수 있습니다.' },
+  ind:   { name: '산업 · 부품 · 소재',    market: 17, rule: '품목별 관세 코드(HS)와 CCC 인증 대상 여부를 먼저 확인하세요. 현지 제조사와의 공급 계약이나 공동 생산으로 들어가는 경우가 많습니다.' },
+  it:    { name: 'IT · AI · 소프트웨어',  market: 16, rule: '중국에서 서비스를 운영하려면 ICP 허가와 개인정보·데이터 국외 이전 규정을 검토해야 합니다. 현지 법인 또는 파트너를 통한 진출이 일반적입니다.' },
+  etc:   { name: '기타',                market: 15, rule: '업종에 맞는 인허가와 유통 경로를 상담에서 함께 확인해 드립니다.' }
+};
+
+var HB_STAGES = { idea: ['처음 검토하는 단계', 6], research: ['시장을 조사하는 중', 12], contact: ['중국 파트너와 접촉 중', 18], export: ['이미 수출하고 있음', 24] };
+var HB_CERTS  = { none: ['아직 인증·허가 없음', 6], kr: ['국내 인증·허가 보유', 13], cnwip: ['중국 인증·허가 진행 중', 19], cn: ['중국 인증·허가 보유', 25] };
+var HB_GOALS  = { dist: '유통 파트너', mfg: '제조 · OEM 파트너', inv: '투자 유치', jv: '합작 · 공동 법인', unsure: '아직 모름' };
+
+function hbDiagnose(d) {
+  var ind = HB_INDUSTRIES[d.industry] || HB_INDUSTRIES.etc;
+  var stage = HB_STAGES[d.stage] || HB_STAGES.idea;
+  var cert = HB_CERTS[d.cert] || HB_CERTS.none;
+  var cnDocs = d.cnDocs === 'yes';
+
+  var market = ind.market;                                   // 25점 만점: 업종의 중국 시장 매력도
+  var regulatory = cert[1];                                  // 25점 만점: 인허가 준비도
+  var readiness = Math.min(25, stage[1] + (cnDocs ? 4 : 0));  // 25점 만점: 진출 준비도
+  var partner = 14 + (d.goal && d.goal !== 'unsure' ? 6 : 0) + (stage[1] >= 18 ? 3 : 0) + (cnDocs ? 2 : 0); // 25점 만점
+  partner = Math.min(25, partner);
+  var total = market + regulatory + readiness + partner;
+
+  var grade, verdict;
+  if (total >= 80)      { grade = 'A'; verdict = '지금 바로 파트너를 만나도 좋은 단계입니다.'; }
+  else if (total >= 65) { grade = 'B'; verdict = '준비가 잘 되어 있습니다. 몇 가지만 보완하면 진출할 수 있습니다.'; }
+  else if (total >= 50) { grade = 'C'; verdict = '가능성은 충분합니다. 인허가와 자료 준비를 먼저 갖추세요.'; }
+  else                  { grade = 'D'; verdict = '지금은 준비 단계입니다. 순서를 정해 하나씩 갖추면 됩니다.'; }
+
+  var todos = [];
+  todos.push(ind.rule);
+  if (d.cert === 'none' || d.cert === 'kr') todos.push('중국 인증·허가 일정과 비용을 먼저 확인하세요. 진출 일정 전체가 여기에 달려 있습니다.');
+  if (!cnDocs) todos.push('중문 회사소개서와 제품 자료를 준비하세요. 중국 파트너가 가장 먼저 요청하는 자료입니다.');
+  if (d.goal === 'unsure' || !d.goal) todos.push('유통·제조·투자 중 어떤 파트너가 필요한지 먼저 정하면 매칭이 훨씬 빨라집니다.');
+  if (d.stage === 'contact' || d.stage === 'export') todos.push('이미 접촉 중인 중국 파트너가 있다면 계약 전에 신용·실사 확인을 권합니다.');
+  todos.push('하오브릿지 파트너 매칭을 신청하시면 맞는 중국 기업을 골라 직접 소개해 드립니다.');
+
+  return {
+    total: total, grade: grade, verdict: verdict,
+    axes: [
+      { label: '시장 매력도', score: market },
+      { label: '인허가 준비도', score: regulatory },
+      { label: '진출 준비도', score: readiness },
+      { label: '파트너 연결 가능성', score: partner }
+    ],
+    industryName: ind.name, stageName: stage[0], certName: cert[0], goalName: HB_GOALS[d.goal] || HB_GOALS.unsure,
+    todos: todos.slice(0, 4)
+  };
+}
+
+
+var ROUTES = ['home','maison','services','diagnosis','matching','consult','thanks'];
+function route(){
+  var r = (location.hash || '#home').slice(1).split('?')[0];
+  if (ROUTES.indexOf(r) < 0) r = 'home';
+  ROUTES.forEach(function(x){ var el=document.getElementById('p-'+x); if(el) el.classList.toggle('on', x===r); });
+  document.querySelectorAll('.nav nav a[data-r]').forEach(function(a){ a.classList.toggle('on', a.dataset.r===r); });
+  document.getElementById('mobileMenu').classList.remove('open');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+function toggleMenu(b){ var m=document.getElementById('mobileMenu'); m.classList.toggle('open'); b.setAttribute('aria-expanded', m.classList.contains('open')); }
+
+document.querySelectorAll('.chips').forEach(function(g){
+  g.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    g.querySelectorAll('button').forEach(function(x){ x.classList.remove('on'); x.setAttribute('aria-pressed','false'); });
+    b.classList.add('on'); b.setAttribute('aria-pressed','true');
+  });
+});
+
+function collect(form){
+  var d = { action: form.dataset.kind };
+  form.querySelectorAll('input[name],select[name],textarea[name]').forEach(function(i){ if(i.type!=='checkbox') d[i.name]=i.value.trim(); });
+  form.querySelectorAll('.chips').forEach(function(g){ var on=g.querySelector('button.on'); d[g.dataset.name]= on ? on.dataset.v : ''; });
+  return d;
+}
+function validate(form, d){
+  var req = { diag:['company','industry','stage','cert','goal','cnDocs','name','email'], match:['company','industry','product','goal','name','email','phone'], consult:['company','name','email','phone'] }[d.action];
+  for (var i=0;i<req.length;i++) if(!d[req[i]]) return '표시(*)된 항목을 모두 채워 주세요.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return '이메일 주소를 다시 확인해 주세요.';
+  if (!form.querySelector('[name=agree]').checked) return '개인정보 수집 · 이용에 동의해 주세요.';
+  return '';
+}
+function post(d){
+  return fetch(API_URL, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d) }).then(function(r){ return r.json(); });
+}
+
+document.querySelectorAll('form.lux').forEach(function(form){
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var d = collect(form), err = form.querySelector('.err'), btn = form.querySelector('button[type=submit]');
+    var msg = validate(form, d); err.textContent = msg; if (msg) return;
+    if (d.action==='consult') d.when = [d.date, d.time].filter(Boolean).join(' ');
+    btn.disabled = true; var label = btn.textContent; btn.textContent = '처리 중…';
+    var job = API_URL ? post(d) : Promise.resolve(demo(d));
+    job.then(function(res){
+      if (!res.ok) { err.textContent = res.error || '잠시 후 다시 시도해 주세요.'; return; }
+      if (d.action==='diag') showResult(d, res); else showThanks(d.action, res.no);
+      form.reset(); form.querySelectorAll('.chips button').forEach(function(b){ b.classList.remove('on'); });
+    }).catch(function(){ err.textContent = '연결이 원활하지 않습니다. 잠시 후 다시 시도해 주세요.'; })
+      .finally(function(){ btn.disabled=false; btn.textContent=label; });
+  });
+});
+
+function demo(d){
+  var no = (d.action==='diag'?'D':d.action==='match'?'M':'C') + 'DEMO';
+  return d.action==='diag' ? { ok:true, no:no, result: hbDiagnose(d), mailed:false, demo:true } : { ok:true, no:no };
+}
+
+function showResult(d, res){
+  var r = res.result;
+  document.getElementById('rCompany').textContent = d.company + ' · ' + r.industryName;
+  document.getElementById('rGrade').textContent = '100점 만점 · ' + r.grade + '등급';
+  document.getElementById('rVerdict').textContent = r.verdict;
+  document.getElementById('rAxes').innerHTML = r.axes.map(function(a){
+    return '<div class="axis"><span class="t">'+a.label+'</span><div class="track"><div class="fill" style="width:0" data-w="'+(a.score/25*100)+'%"></div></div><span class="v">'+a.score+' / 25</span></div>';
+  }).join('');
+  var ol = document.getElementById('rTodos'); ol.innerHTML='';
+  r.todos.forEach(function(t){ var li=document.createElement('li'); li.textContent=t; ol.appendChild(li); });
+  document.getElementById('rMail').textContent = res.demo ? '미리보기 모드에서는 메일이 발송되지 않습니다.' : (res.mailed ? '상세 리포트를 ' + d.email + ' 로 보내드렸습니다. (접수번호 ' + res.no + ')' : '접수번호 ' + res.no + ' — 리포트 메일은 담당자가 확인 후 보내드리겠습니다.');
+  document.getElementById('diagForm').hidden = true;
+  document.getElementById('diagResult').hidden = false;
+  window.scrollTo(0,0);
+  var el = document.getElementById('rTotal'), start = null, target = r.total;
+  function tick(ts){ if(!start) start=ts; var p=Math.min(1,(ts-start)/1400); el.textContent=Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); }
+  requestAnimationFrame(tick);
+  setTimeout(function(){ document.querySelectorAll('#rAxes .fill').forEach(function(f){ f.style.width=f.dataset.w; }); }, 150);
+}
+function resetDiag(){ document.getElementById('diagForm').hidden=false; document.getElementById('diagResult').hidden=true; }
+window.addEventListener('hashchange', function(){ if(location.hash==='#diagnosis') resetDiag(); });
+
+function showThanks(kind, no){
+  var t = { match:['매칭 신청을 정중히 받았습니다','귀사에 맞는 중국 파트너를 골라 매칭 리포트를 메일로 보내드리고,<br>영업일 3일 안에 담당자가 직접 연락드리겠습니다.'],
+            consult:['상담 신청을 정중히 받았습니다','일정을 확인한 뒤 영업일 1일 안에<br>확정 안내를 드리겠습니다.'] }[kind];
+  document.getElementById('tTitle').textContent = t[0];
+  document.getElementById('tBody').innerHTML = t[1];
+  document.getElementById('tNo').textContent = no ? '접수번호 · ' + no : '';
+  location.hash = '#thanks';
+}
+
+if (!API_URL) document.getElementById('demoBar').hidden = false;
+if (CALENDAR_URL) { var c=document.getElementById('calBtn'); c.href=CALENDAR_URL; c.hidden=false; }
+if (FOOT_INFO) document.getElementById('footInfo').innerHTML = FOOT_INFO.replace(/</g,'&lt;') + '<br>© HAOBRIDGE · 好桥';
+route();
+</script>
+</body>
+</html>
